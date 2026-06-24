@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K9 Detection Trainer</title>
+  <link rel="stylesheet" href="app/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1>🐕 K9 Detection Trainer</h1>
+      <nav>
+        <button class="nav-btn active" data-view="dashboard">Dashboard</button>
+        <button class="nav-btn" data-view="dogs">Perros</button>
+        <button class="nav-btn" data-view="sessions">Sesiones</button>
+        <button class="nav-btn" data-view="stats">Estadísticas</button>
+      </nav>
+      <div class="sponsor-badge">
+        <a href="https://paypal.me/marcelocorales" target="_blank">☕ Donar</a>
+        <a href="https://github.com/sponsors/Modestogenio" target="_blank">⭐ Sponsor</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="view-dashboard" class="view active"></div>
+    <div id="view-dogs" class="view"></div>
+    <div id="view-sessions" class="view"></div>
+    <div id="view-stats" class="view"></div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app/js/dogs.js"></script>
+  <script src="app/js/sessions.js"></script>
+  <script src="app/js/stats.js"></script>
+  <script src="app/js/app.js"></script>
+</body>
+</html>
